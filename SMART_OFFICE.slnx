@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SMART_OFFICE.Tests/SMART_OFFICE.Tests.csproj" />
+  <Project Path="SMART_OFFICE/SMART_OFFICE.csproj" />
+</Solution>
